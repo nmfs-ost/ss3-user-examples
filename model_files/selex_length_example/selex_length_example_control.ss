@@ -1,4 +1,4 @@
-#V3.30.26.00;_safe;_compile_date:_Oct 29 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
+#V3.30.27.00;_safe;_compile_date:_Dec 22 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
 #_Stock_Synthesis_is_a_work_of_the_U.S._Government_and_is_not_subject_to_copyright_protection_in_the_United_States.
 #_Foreign_copyrights_may_apply._See_copyright.txt_for_more_information.
 #_User_support_available_at:_https://groups.google.com/g/ss3-forum_and_NMFS.Stock.Synthesis@noaa.gov
@@ -175,7 +175,7 @@
 # Type6_size_non-parametric 0.0315547 0.035194 0.0392396 0.0437005 0.048642 0.0541583 0.0603945 0.0675828 0.0760993 0.0865726 0.100118 0.118913 0.118913
 # Type24_size_double-normal 0.0305779 0.0341038 0.0380194 0.0423408 0.0471288 0.0524709 0.0585063 0.0654604 0.0736976 0.0838266 0.0969262 0.115104 0.115104
 # Type25_size_exponential-logistic 0.0297116 0.0331513 0.0369769 0.0411695 0.0457595 0.0508279 0.0565165 0.0630509 0.0707874 0.080311 0.0926505 0.109809 0.109809
-# Type27_size_cubic-spline 0.0310649 0.0346464 0.0386242 0.0430099 0.0478618 0.0532696 0.0593762 0.0664106 0.0747426 0.0849882 0.0982392 0.116627 0.116627
+# Type27_size_cubic-spline 0.0310649 0.0346464 0.0386242 0.0430099 0.0478618 0.0532696 0.0593762 0.0664106 0.0747426 0.0849882 0.0982391 0.116627 0.116627
 #
 #_Q_setup for fleets with cpue or survey or deviation data
 #_1:  fleet number
@@ -254,24 +254,24 @@
              1           100            25             0           0.5             0        -99          0          0          0          0          0          0          0  #  SizeSel_P1_Type6_size_non-parametric(2)
              1           100            70             0           0.5             0        -99          0          0          0          0          0          0          0  #  SizeSel_P2_Type6_size_non-parametric(2)
             -5             5      -1.97894             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P3_Type6_size_non-parametric(2)
-            -5             5     0.0272906             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P4_Type6_size_non-parametric(2)
+            -5             5     0.0272907             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P4_Type6_size_non-parametric(2)
             -5             5        0.3687             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P5_Type6_size_non-parametric(2)
             -5             5     -0.191999             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P6_Type6_size_non-parametric(2)
             -5             5          -0.1             0           0.5             0         -2          0          0          0          0          0          0          0  #  SizeSel_P7_Type6_size_non-parametric(2)
 # 3   Type24_size_double-normal LenSelex
             30            60       45.5372            36             5             0          2          0          0          0          0          0          0          0  #  Size_DblN_peak_Type24_size_double-normal(3)
             -7             7      -3.07968          -0.5             2             0          3          0          0          0          0          0          0          0  #  Size_DblN_top_logit_Type24_size_double-normal(3)
-            -5            10       5.28716          1.75             5             0          3          0          0          0          0          0          0          0  #  Size_DblN_ascend_se_Type24_size_double-normal(3)
+            -5            10       5.28715          1.75             5             0          3          0          0          0          0          0          0          0  #  Size_DblN_ascend_se_Type24_size_double-normal(3)
             -5            10       1.87106           0.1             2             0          4          0          0          0          0          0          0          0  #  Size_DblN_descend_se_Type24_size_double-normal(3)
           -999            15          -999            -1             5             0        -99          0          0          0          0          0          0          0  #  Size_DblN_start_logit_Type24_size_double-normal(3)
           -999            15      0.590793             1             5             0          4          0          0          0          0          0          0          0  #  Size_DblN_end_logit_Type24_size_double-normal(3)
 # 4   Type25_size_exponential-logistic LenSelex
           0.02             1      0.337927             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P1_Type25_size_exponential-logistic(4)
           0.01          0.99      0.367237             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P2_Type25_size_exponential-logistic(4)
-         0.001           0.6     0.0618356             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P3_Type25_size_exponential-logistic(4)
+         0.001           0.6     0.0618355             0           0.5             0          2          0          0          0          0          0          0          0  #  SizeSel_P3_Type25_size_exponential-logistic(4)
 # 5   Type27_size_cubic-spline LenSelex
              0             2             0             0             0             0         -9          0          0          0          0          0          0          0  #  SizeSpline_Code_Type27_size_cubic-spline(5)
-        -0.001            10      0.200157             0           0.1             0          3          0          0          0          0          0          0          0  #  SizeSpline_GradLo_Type27_size_cubic-spline(5)
+        -0.001            10      0.200158             0           0.1             0          3          0          0          0          0          0          0          0  #  SizeSpline_GradLo_Type27_size_cubic-spline(5)
            -10          0.01             0             0           0.1             0         -3          0          0          0          0          0          0          0  #  SizeSpline_GradHi_Type27_size_cubic-spline(5)
              1            70            10             0             0             0        -99          0          0          0          0          0          0          0  #  SizeSpline_Knot_1_Type27_size_cubic-spline(5)
              1            70            45             0             0             0        -99          0          0          0          0          0          0          0  #  SizeSpline_Knot_2_Type27_size_cubic-spline(5)
@@ -347,9 +347,12 @@
 #  1 #_crashPenLambda
 #  0 # F_ballpark_lambda
 1 # (0/1/2) read specs for more stddev reporting: 0 = skip, 1 = read specs for reporting stdev for selectivity, size, and numbers, 2 = add options for M,Dyn. Bzero, SmryBio
- 4 1 -1 23 # Selectivity: (1) 0 to skip or fleet, (2) 1=len/2=age/3=combined, (3) year, (4) N selex bins; NOTE: combined reports in age bins
- 1 1 # Growth: (1) 0 to skip or growth pattern, (2) growth ages; NOTE: does each sex
- 1 -1 1 # Numbers-at-age: (1) 0 or area(-1 for all), (2) year, (3) N ages;  NOTE: sums across morphs
+  4 1 -1 23 # Selectivity: (1) 0 to skip or fleet, (2) 1=len/2=age/3=combined, (3) year, (4) N selex bins; NOTE: combined reports in age bins
+  1 1 # Growth: (1) 0 to skip or growth pattern, (2) growth ages; NOTE: does each sex
+  1 -1 1 # Numbers-at-age: (1) 0 or area(-1 for all), (2) year, (3) N ages;  NOTE: sums across morphs
+#COND2  0 0 # Mortality: (1) 0 to skip or growth pattern, (2) N ages for mortality; NOTE: does each sex
+#COND2 0 # Dyn Bzero: 0 to skip, 1 to include, or 2 to add recr
+#COND2 0 # SmryBio: 0 to skip, 1 to include
  1 3 5 7 9 11 13 15 17 19 21 23 25 27 29 31 33 35 37 39 41 43 45 # vector with selex std bins (-1 in first bin to self-generate)
  -1 # vector with growth std ages picks (-1 in first bin to self-generate)
  20 # vector with NatAge std ages (-1 in first bin to self-generate)
