@@ -1,12 +1,12 @@
-#V3.30.26.00;_safe;_compile_date:_Oct 29 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
+#V3.30.27.00;_safe;_compile_date:_Dec 22 2026;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_13.2
 selex_length_example_data.ss #_DataFile 
 selex_length_example_control.ss #_Control 
-Run_Date: Fri Oct 30 17:32:27 2026
-Final_phase: 4  N_iterations: 149
+Run_Date: Tue Dec 22 19:34:31 2026
+Final_phase: 4  N_iterations: 108
 #_LIKELIHOOD 
 Label logL*Lambda
 TOTAL_LogL 397.755
-Catch 8.68686e-09
+Catch 8.68685e-09
 Survey -21.7971
 Length_comp 126.457
 Age_comp 291.92
@@ -58,26 +58,26 @@ Size_95%width_Type1_size_logistic(1) 6.30112 2.26984 Act 0.104869
 SizeSel_P1_Type6_size_non-parametric(2) 25 0 Fix 0.242424
 SizeSel_P2_Type6_size_non-parametric(2) 70 0 Fix 0.69697
 SizeSel_P3_Type6_size_non-parametric(2) -1.97894 0.747025 Act 0.302106
-SizeSel_P4_Type6_size_non-parametric(2) 0.0272906 0.256872 Act 0.502729
+SizeSel_P4_Type6_size_non-parametric(2) 0.0272907 0.256872 Act 0.502729
 SizeSel_P5_Type6_size_non-parametric(2) 0.3687 0.240702 Act 0.53687
 SizeSel_P6_Type6_size_non-parametric(2) -0.191999 0.297053 Act 0.4808
 SizeSel_P7_Type6_size_non-parametric(2) -0.1 0 Fix 0.49
-Size_DblN_peak_Type24_size_double-normal(3) 45.5372 3.53758 Act 0.517907
-Size_DblN_top_logit_Type24_size_double-normal(3) -3.07968 2.25968 Act 0.280023
-Size_DblN_ascend_se_Type24_size_double-normal(3) 5.28716 0.596326 Act 0.68581
+Size_DblN_peak_Type24_size_double-normal(3) 45.5372 3.53757 Act 0.517907
+Size_DblN_top_logit_Type24_size_double-normal(3) -3.07968 2.25967 Act 0.280023
+Size_DblN_ascend_se_Type24_size_double-normal(3) 5.28715 0.596325 Act 0.68581
 Size_DblN_descend_se_Type24_size_double-normal(3) 1.87106 2.17705 Act 0.45807
 Size_DblN_start_logit_Type24_size_double-normal(3) -999 0 Fix 0
 Size_DblN_end_logit_Type24_size_double-normal(3) 0.590793 0.412363 Act 0.98579
 SizeSel_P1_Type25_size_exponential-logistic(4) 0.337927 0.114774 Act 0.324415
 SizeSel_P2_Type25_size_exponential-logistic(4) 0.367237 0.0229402 Act 0.364528
-SizeSel_P3_Type25_size_exponential-logistic(4) 0.0618356 0.0442023 Act 0.101562
+SizeSel_P3_Type25_size_exponential-logistic(4) 0.0618355 0.0442023 Act 0.101562
 SizeSpline_Code_Type27_size_cubic-spline(5) 0 0 Fix 0
-SizeSpline_GradLo_Type27_size_cubic-spline(5) 0.200157 0.13959 Act 0.0201137
+SizeSpline_GradLo_Type27_size_cubic-spline(5) 0.200158 0.139587 Act 0.0201137
 SizeSpline_GradHi_Type27_size_cubic-spline(5) 0 0 Fix 0.999001
 SizeSpline_Knot_1_Type27_size_cubic-spline(5) 10 0 Fix 0.130435
 SizeSpline_Knot_2_Type27_size_cubic-spline(5) 45 0 Fix 0.637681
 SizeSpline_Knot_3_Type27_size_cubic-spline(5) 60 0 Fix 0.855072
-SizeSpline_Val_1_Type27_size_cubic-spline(5) -4.95821 1.31051 Act 0.00417943
+SizeSpline_Val_1_Type27_size_cubic-spline(5) -4.95821 1.31048 Act 0.00417927
 SizeSpline_Val_2_Type27_size_cubic-spline(5) 0 0 Fix 0.5
 SizeSpline_Val_3_Type27_size_cubic-spline(5) -0.473966 0.143436 Act 0.452603
 #_Derived_Quantities
@@ -101,7 +101,7 @@ SSB_2013 3156.12 767.297
 Recr_Virgin 9612.73 378.368
 Recr_Initial 9612.73 378.368
 Recr_2001 9612.73 378.368
-Recr_2002 9524.95 379.351
+Recr_2002 9524.95 379.352
 Recr_2003 9416.36 380.963
 Recr_2004 9285.51 383.638
 Recr_2005 9132.98 387.991
@@ -160,11 +160,11 @@ Totbio_unfished 50337.4 1981.34
 SmryBio_unfished 49576.9 1951.4
 Recr_unfished 9612.73 378.368
 SSB_Btgt 8210.2 323.163
-SPR_Btgt 0.45 1.39762e-18
+SPR_Btgt 0.45 1.25402e-18
 annF_Btgt 0.111252 0.000507446
 Dead_Catch_Btgt 2655.63 87.4338
 SSB_SPR 7090.63 279.095
-annF_SPR 0.129974 0.000533196
+annF_SPR 0.129974 0.000533197
 Dead_Catch_SPR 2770.88 91.0396
 SSB_MSY 5363.17 212.995
 SPR_MSY 0.322852 0.000557163
@@ -180,15 +180,15 @@ SSB_for_SRR_bench 20525.5 807.908
 ForeCatch_2013 4207.12 168.181
 OFLCatch_2013 4207.12 168.181
 #_Extra_stdev
-LenSelex_std_4_Fem_L_10 0.000574246 0.00156139
+LenSelex_std_4_Fem_L_10 0.000574245 0.00156138
 LenSelex_std_4_Fem_L_14 0.00203937 0.00456571
-LenSelex_std_4_Fem_L_18 0.00722638 0.012703
-LenSelex_std_4_Fem_L_22 0.0253873 0.0323569
-LenSelex_std_4_Fem_L_26 0.0863771 0.0683681
+LenSelex_std_4_Fem_L_18 0.00722637 0.012703
+LenSelex_std_4_Fem_L_22 0.0253872 0.0323569
+LenSelex_std_4_Fem_L_26 0.086377 0.0683681
 LenSelex_std_4_Fem_L_30 0.263511 0.093532
-LenSelex_std_4_Fem_L_34 0.605264 0.0870429
-LenSelex_std_4_Fem_L_38 0.90889 0.0729482
-LenSelex_std_4_Fem_L_42 0.999657 0.00438157
+LenSelex_std_4_Fem_L_34 0.605264 0.087043
+LenSelex_std_4_Fem_L_38 0.90889 0.0729483
+LenSelex_std_4_Fem_L_42 0.999657 0.00438155
 LenSelex_std_4_Fem_L_46 0.968565 0.0321211
 LenSelex_std_4_Fem_L_50 0.903376 0.0479567
 LenSelex_std_4_Fem_L_54 0.83396 0.0643727
@@ -203,15 +203,15 @@ LenSelex_std_4_Fem_L_86 0.427856 0.156562
 LenSelex_std_4_Fem_L_90 0.393548 0.159011
 LenSelex_std_4_Fem_L_94 0.361991 0.160086
 LenSelex_std_4_Fem_L_98 0.332965 0.159984
-LenSelex_std_4_Mal_L_10 0.000574246 0.00156139
+LenSelex_std_4_Mal_L_10 0.000574245 0.00156138
 LenSelex_std_4_Mal_L_14 0.00203937 0.00456571
-LenSelex_std_4_Mal_L_18 0.00722638 0.012703
-LenSelex_std_4_Mal_L_22 0.0253873 0.0323569
-LenSelex_std_4_Mal_L_26 0.0863771 0.0683681
+LenSelex_std_4_Mal_L_18 0.00722637 0.012703
+LenSelex_std_4_Mal_L_22 0.0253872 0.0323569
+LenSelex_std_4_Mal_L_26 0.086377 0.0683681
 LenSelex_std_4_Mal_L_30 0.263511 0.093532
-LenSelex_std_4_Mal_L_34 0.605264 0.0870429
-LenSelex_std_4_Mal_L_38 0.90889 0.0729482
-LenSelex_std_4_Mal_L_42 0.999657 0.00438157
+LenSelex_std_4_Mal_L_34 0.605264 0.087043
+LenSelex_std_4_Mal_L_38 0.90889 0.0729483
+LenSelex_std_4_Mal_L_42 0.999657 0.00438155
 LenSelex_std_4_Mal_L_46 0.968565 0.0321211
 LenSelex_std_4_Mal_L_50 0.903376 0.0479567
 LenSelex_std_4_Mal_L_54 0.83396 0.0643727
